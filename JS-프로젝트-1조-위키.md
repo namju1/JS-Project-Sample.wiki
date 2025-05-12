@@ -1,4 +1,4 @@
-FrontEnd BootCamp 13기 샘플 프로젝트 0조의 Wiki에 오신걸 환영합니다.
+FrontEnd BootCamp 13기 샘플 프로젝트 1조의 Wiki에 오신걸 환영합니다.
 ## 프로젝트 구성원
 ### 무지
 ![무지](https://item.kakaocdn.net/do/605e4a2a6d91f3f30d3fc16010e21dd1617ea012db208c18f6e83b1a90a7baa7)
